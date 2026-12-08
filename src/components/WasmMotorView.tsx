@@ -255,7 +255,17 @@ export function WasmMotorView({
 
           <ol className="list-decimal list-inside space-y-1.5 text-xs text-slate-600 dark:text-slate-400 pt-1">
             <li>
-              Acesse a aba <strong>Actions &gt; build-inkvec-wasm &gt; Run workflow</strong> no seu repositório público.
+              Confirme que o arquivo está exatamente em{' '}
+              <code className="font-mono">.github/workflows/build.yml</code> na branch padrão (geralmente{' '}
+              <code className="font-mono">main</code>).
+            </li>
+            <li>
+              Caso a aba Actions esteja desativada, libere em{' '}
+              <strong>Settings &gt; Actions &gt; General &gt; Allow all actions</strong>.
+            </li>
+            <li>
+              Acesse a aba <strong>Actions &gt; build-inkvec-wasm</strong> na lateral esquerda e clique em{' '}
+              <strong>Run workflow</strong> (esse workflow é manual).
             </li>
             <li>
               Confirme que <code className="font-mono">pkg/inkvec_wasm.js</code> e{' '}
